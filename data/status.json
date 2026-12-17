@@ -1,5 +1,5 @@
 {
-  "ts_utc": "2026-12-16T19:38:46Z",
+  "ts_utc": "2026-12-17T01:01:07Z",
   "threshold_m": 150,
   "source": "stations_override.txt (ICAO list) + aviationweather.gov (METAR/TAF raw)",
   "station_count": 159,
@@ -11,8 +11,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR BIKF 161930Z 03019KT 9999 BKN021 M00/M05 Q0985",
-      "taf": "TAF BIKF 161652Z 1618/1718 02018KT 9999 SCT015 SCT025 TX02/1714Z TNM01/1702Z"
+      "metar": "METAR BIKF 170030Z 02017KT 9999 BKN018 M00/M04 Q0985",
+      "taf": "TAF BIKF 162211Z 1700/1800 02018KT 9999 SCT015 SCT025 TX01/1712Z TNM01/1700Z"
     },
     {
       "icao": "BKPR",
@@ -21,8 +21,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR BKPR 161930Z VRB02KT CAVOK M02/M03 Q1030 NOSIG",
-      "taf": "TAF BKPR 161730Z 1618/1718 VRB03KT CAVOK"
+      "metar": "METAR BKPR 170100Z 25002KT CAVOK M04/M05 Q1028 NOSIG",
+      "taf": "TAF BKPR 162330Z 1700/1724 VRB03KT CAVOK"
     },
     {
       "icao": "EBCI",
@@ -31,8 +31,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EBCI 161920Z 18012KT CAVOK 07/05 Q1015 NOSIG",
-      "taf": "TAF EBCI 161700Z 1618/1724 18011KT CAVOK"
+      "metar": "METAR EBCI 170050Z 19014KT 9999 SCT045 08/04 Q1012 NOSIG",
+      "taf": "TAF EBCI 162300Z 1700/1806 20011KT CAVOK"
     },
     {
       "icao": "EDDB",
@@ -41,8 +41,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDDB 161920Z AUTO 21009KT CAVOK 06/04 Q1018 NOSIG",
-      "taf": "TAF EDDB 161700Z 1618/1718 19009KT CAVOK"
+      "metar": "METAR EDDB 170050Z AUTO 19009KT CAVOK 04/02 Q1016 NOSIG",
+      "taf": "TAF EDDB 162300Z 1700/1724 19009KT CAVOK"
     },
     {
       "icao": "EDDH",
@@ -51,8 +51,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDDH 161920Z AUTO 21013KT 170V230 9999 OVC038 10/06 Q1014 NOSIG",
-      "taf": "TAF EDDH 161700Z 1618/1724 21010KT 9999 SCT030"
+      "metar": "METAR EDDH 170050Z AUTO 21015KT CAVOK 08/04 Q1010 NOSIG",
+      "taf": ""
     },
     {
       "icao": "EDDK",
@@ -61,28 +61,28 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDDK 161920Z AUTO 13006KT CAVOK 07/04 Q1017 NOSIG",
-      "taf": "TAF EDDK 161700Z 1618/1724 15007KT 9999 SCT030"
+      "metar": "METAR EDDK 170050Z AUTO 13008KT CAVOK 06/03 Q1014 NOSIG",
+      "taf": "TAF EDDK 162300Z 1700/1806 15007KT CAVOK"
     },
     {
       "icao": "EDDN",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 1100,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDDN 161920Z AUTO 16006KT 120V190 9999 OVC005 04/03 Q1022 TEMPO OVC004",
-      "taf": "TAF EDDN 161700Z 1618/1718 16006KT 9999 OVC009"
+      "metar": "METAR EDDN 170050Z AUTO 14007KT 1100 1000 R28/1300D BR OVC001 02/02 Q1020",
+      "taf": ""
     },
     {
       "icao": "EDDS",
       "alert": "OK",
-      "vis_m": 9999,
-      "fzfg": false,
+      "vis_m": 600,
+      "fzfg": true,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDDS 161920Z AUTO VRB01KT CAVOK 00/M01 Q1020 NOSIG",
-      "taf": "TAF EDDS 161700Z 1618/1718 VRB03KT CAVOK"
+      "metar": "METAR EDDS 170050Z AUTO VRB01KT 0600 0400 R25/1100D FZFG FEW001 M02/M02 Q1018",
+      "taf": "TAF EDDS 162300Z 1700/1724 VRB03KT 7000 FEW002"
     },
     {
       "icao": "EDFH",
@@ -91,7 +91,7 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDFH 161920Z 19003KT 9999 FEW007 03/03 Q1019",
+      "metar": "METAR EDFH 170050Z 17006KT 140V210 CAVOK 05/04 Q1016",
       "taf": ""
     },
     {
@@ -101,7 +101,7 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDJA 161920Z 28004KT 270V330 CAVOK 02/M00 Q1022",
+      "metar": "METAR EDJA 170050Z AUTO 18004KT 9999 SCT220/// 03/00 Q1019",
       "taf": "TAF EDJA 161700Z 1618/1703 19004KT CAVOK"
     },
     {
@@ -111,7 +111,7 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDLW 161920Z 17014KT CAVOK 08/04 Q1015",
+      "metar": "METAR EDLW 170050Z AUTO 18016KT 9999 // NCD 07/03 Q1012",
       "taf": "TAF EDLW 161700Z 1618/1718 19012KT CAVOK"
     },
     {
@@ -121,28 +121,28 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDNY 161920Z VRB01KT 0450 0400 R24/0500N FG VV/// 01/01 Q1023",
+      "metar": "METAR EDNY 170050Z AUTO VRB02KT 0450 0400 R24/0550U // VV/// M01/M01 Q1021",
       "taf": "TAF EDNY 161700Z 1618/1703 VRB02KT 0600 FG VV001"
     },
     {
       "icao": "EDSB",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 8000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EDSB 161920Z AUTO 14002KT 9999 FEW006 02/02 Q1021",
+      "metar": "METAR EDSB 170050Z AUTO 17003KT 8000 2500 BR NCD M01/M01 Q1018",
       "taf": ""
     },
     {
       "icao": "EETN",
       "alert": "OK",
-      "vis_m": 3100,
+      "vis_m": 3600,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EETN 161920Z 20011KT 3100 DZ BR OVC004 03/03 Q1002 TEMPO 1500",
-      "taf": "TAF EETN 161730Z 1618/1718 20008KT 9999 OVC005"
+      "metar": "METAR EETN 170050Z 24011KT 3600 BR OVC002 05/05 Q1002",
+      "taf": "TAF EETN 162330Z 1700/1724 23012KT 3000 DZ BR BKN003 OVC006"
     },
     {
       "icao": "EFTU",
@@ -151,18 +151,18 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EFTU 161920Z AUTO 27010KT 9999 OVC002 03/03 Q1000",
-      "taf": ""
+      "metar": "METAR EFTU 170050Z AUTO 24006KT 9999 OVC002 02/02 Q1001",
+      "taf": "TAF EFTU 162325Z 1700/1724 25008KT 9999 OVC002"
     },
     {
       "icao": "EGBB",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 1600,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGBB 161920Z 23004KT 190V260 9999 FEW043 06/06 Q1010",
-      "taf": "TAF EGBB 161700Z 1618/1718 23005KT 9999 SCT030"
+      "metar": "METAR EGBB 170050Z 19005KT 1600 BR BKN002 04/04 Q1010",
+      "taf": ""
     },
     {
       "icao": "EGGP",
@@ -171,8 +171,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGGP 161920Z 19003KT 160V230 CAVOK 07/06 Q1009",
-      "taf": "TAF EGGP 161655Z 1618/1718 18007KT 9999 SCT030"
+      "metar": "METAR EGGP 170050Z 19004KT 150V220 CAVOK 05/04 Q1008",
+      "taf": "TAF EGGP 162257Z 1700/1724 18004KT 9999 SCT030"
     },
     {
       "icao": "EGGW",
@@ -181,27 +181,27 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGGW 161920Z AUTO 33009KT 9999 -RA FEW011/// BKN043/// //////TCU 05/05 Q1010",
-      "taf": "TAF EGGW 161703Z 1618/1718 32010KT 9999 SCT016"
+      "metar": "METAR EGGW 170050Z AUTO 22005KT 9999 NCD 04/03 Q1011",
+      "taf": ""
     },
     {
       "icao": "EGKK",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 7000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGKK 161920Z 32007KT 9999 -RA SCT007 BKN025 08/07 Q1010",
-      "taf": "TAF EGKK 161701Z 1618/1724 20013KT 9999 SCT016"
+      "metar": "METAR EGKK 170050Z 23003KT 7000 NSC 05/04 Q1012",
+      "taf": "TAF EGKK 162253Z 1700/1806 24004KT 9999 SCT016"
     },
     {
       "icao": "EGNM",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGNM 161920Z 24007KT 9999 FEW018 06/04 Q1008",
+      "metar": "",
       "taf": ""
     },
     {
@@ -211,8 +211,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGPD 161920Z COR AUTO 21008KT 9999 NCD 04/02 Q1001 NOSIG",
-      "taf": "TAF EGPD 161656Z 1618/1718 19007KT 9999 FEW030"
+      "metar": "METAR EGPD 170050Z COR AUTO 15005KT 120V180 9999 NCD 03/01 Q0999 NOSIG",
+      "taf": "TAF EGPD 162254Z 1700/1724 19009KT 9999 FEW025"
     },
     {
       "icao": "EGPF",
@@ -221,8 +221,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EGPF 161920Z AUTO 22011KT 9999 SCT042/// //////TCU 06/04 Q1004",
-      "taf": "TAF EGPF 161659Z 1618/1718 22010KT 9999 FEW030"
+      "metar": "METAR EGPF 170050Z AUTO 19009KT 9999 BKN014/// OVC046/// //////CB 07/05 Q1002",
+      "taf": "TAF EGPF 162258Z 1700/1724 20011KT 9999 FEW018"
     },
     {
       "icao": "EHBK",
@@ -231,8 +231,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EHBK 161925Z AUTO 18015KT 160V220 9999 NSC 08/04 Q1015 NOSIG",
-      "taf": "TAF EHBK 161720Z 1618/1724 18010KT CAVOK"
+      "metar": "METAR EHBK 170055Z AUTO 20014KT 150V220 9999 NSC 08/03 Q1012",
+      "taf": "TAF EHBK 162314Z 1700/1806 20010KT CAVOK"
     },
     {
       "icao": "EHEH",
@@ -241,18 +241,18 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EHEH 161925Z AUTO 19012KT 9999 OVC210 09/05 Q1014 BLU NOSIG RMK TREND REMOTE BY EHWX",
-      "taf": "TAF EHEH 161701Z 1618/1800 19010KT CAVOK"
+      "metar": "METAR EHEH 170025Z AUTO 19013KT 160V220 9999 FEW096 OVC100 09/04 Q1011 BLU",
+      "taf": "TAF EHEH 162335Z 1700/1806 19010KT CAVOK"
     },
     {
       "icao": "EKBI",
       "alert": "OK",
-      "vis_m": 5000,
+      "vis_m": 4500,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EKBI 161920Z AUTO 21015G28KT 180V240 5000 RA OVC010/// 08/07 Q1008",
-      "taf": "TAF EKBI 161727Z 1618/1718 21015KT 8000 BKN008"
+      "metar": "METAR EKBI 170050Z AUTO 21012KT 4500 -RA OVC005/// 07/07 Q1006",
+      "taf": "TAF EKBI 162327Z 1700/1724 21013KT 6000 -RA BKN006"
     },
     {
       "icao": "EKCH",
@@ -261,8 +261,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EKCH 161920Z 22016KT CAVOK 08/07 Q1011 TEMPO BKN012",
-      "taf": "TAF EKCH 161727Z 1618/1718 22013KT 9000 BKN009"
+      "metar": "METAR EKCH 170050Z AUTO 19010KT 9999 BKN050/// 07/06 Q1009 NOSIG",
+      "taf": "TAF EKCH 162327Z 1700/1724 21012KT 9000 BKN025"
     },
     {
       "icao": "ENAL",
@@ -271,8 +271,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENAL 161920Z 19009KT 9999 SCT022 BKN027 05/03 Q0998 RMK WIND RWY 06 20020KTWIND RWY 06 18019KT",
-      "taf": "TAF ENAL 161700Z 1618/1703 19015KT 9999 -SHRA FEW020 BKN035"
+      "metar": "METAR ENAL 170050Z AUTO 20010KT 9999 NCD 06/01 Q0996",
+      "taf": "TAF ENAL 162300Z 1700/1709 19012KT 9999 FEW020 SCT040"
     },
     {
       "icao": "ENBR",
@@ -281,18 +281,18 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENBR 161920Z 12004KT 9999 FEW020CB SCT042 03/02 Q1001 NOSIG RMK WIND 1200FT 20009KT",
-      "taf": ""
+      "metar": "METAR ENBR 170050Z AUTO 13009KT 9999 SCT013/// SCT017/// BKN037/// 04/03 Q1000 RMK WIND 1200FT 15014KT",
+      "taf": "TAF ENBR 162300Z 1700/1724 16008KT 9999 -SHRA FEW015 BKN025"
     },
     {
       "icao": "ENGM",
       "alert": "OK",
-      "vis_m": 550,
-      "fzfg": false,
+      "vis_m": 450,
+      "fzfg": true,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENGM 161920Z VRB02KT 0550 0500SW R19R/0600U R01R/0800D R19L/0600N R01L/0600N -RA FG VV002 00/M00 Q1001 TEMPO 0700 -DZRA FG",
-      "taf": "TAF ENGM 161700Z 1618/1718 VRB03KT 0300 FG VV001"
+      "metar": "METAR ENGM 170050Z 18003KT 0450 0400SW R19R/1000U R01R/0500N R19L/0500N R01L/0450N FZFG VV002 M01/M02 Q1000",
+      "taf": "TAF ENGM 162300Z 1700/1724 VRB03KT 0300 FZFG VV001"
     },
     {
       "icao": "ENHD",
@@ -301,7 +301,7 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENHD 161920Z 16009KT 9999 FEW029 05/04 Q1002",
+      "metar": "METAR ENHD 170050Z AUTO 20014KT 9999 FEW030/// SCT036/// BKN045/// 07/05 Q1001",
       "taf": ""
     },
     {
@@ -311,8 +311,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENTC 161920Z 24008KT 200V260 CAVOK M01/M02 Q0990 NOSIG RMK WIND 2600FT 18011KT",
-      "taf": "TAF ENTC 161700Z 1618/1718 22005KT 9999 SCT040 BKN050"
+      "metar": "METAR ENTC 170050Z AUTO 19016KT 9999 SCT028/// BKN034/// BKN039/// 00/M04 Q0990 RMK WIND 2600FT 19020KT",
+      "taf": "TAF ENTC 162300Z 1700/1724 20014KT 9999 FEW040 BKN050"
     },
     {
       "icao": "ENTO",
@@ -321,8 +321,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENTO 161920Z VRB02KT 9999 -RA OVC029 04/04 Q1002 TEMPO RA BKN014",
-      "taf": "TAF ENTO 161700Z 1618/1718 26008KT 9999 FEW015 BKN030"
+      "metar": "METAR ENTO 170050Z AUTO 26006KT 230V300 9999 NCD 03/02 Q1002",
+      "taf": "TAF ENTO 162300Z 1700/1724 25005KT CAVOK"
     },
     {
       "icao": "ENVA",
@@ -331,8 +331,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENVA 161920Z 14005KT 120V180 9999 BKN045 00/M01 Q0998 NOSIG RMK WIND 670FT 17010KT",
-      "taf": "TAF ENVA 161700Z 1618/1718 10005KT 9999 SCT040"
+      "metar": "METAR ENVA 170050Z AUTO 09006KT 9999 NCD 00/M01 Q0998 RMK WIND 670FT 16005KT",
+      "taf": "TAF ENVA 162300Z 1700/1724 10005KT 9999 SCT040"
     },
     {
       "icao": "ENZV",
@@ -341,8 +341,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ENZV 161920Z 17007KT 9999 -SHRA FEW025 BKN033 05/04 Q1003 NOSIG",
-      "taf": "TAF ENZV 161700Z 1618/1718 17008KT 9999 -SHRA FEW020 BKN035"
+      "metar": "METAR ENZV 170050Z AUTO 16008KT 9999 FEW027/// SCT034/// BKN041/// 05/04 Q1002",
+      "taf": "TAF ENZV 162300Z 1700/1724 17008KT 9999 -SHRA FEW020 BKN035"
     },
     {
       "icao": "EPGD",
@@ -351,18 +351,18 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPGD 161930Z 23008KT 9999 BKN005 07/06 Q1016",
-      "taf": "TAF EPGD 161730Z 1618/1718 24012KT 9999 BKN005"
+      "metar": "METAR EPGD 170030Z 22008KT CAVOK 07/05 Q1014",
+      "taf": "TAF EPGD 162330Z 1700/1724 22010KT 9999 SCT007 BKN040"
     },
     {
       "icao": "EPKK",
       "alert": "OK",
-      "vis_m": 5000,
-      "fzfg": false,
+      "vis_m": 800,
+      "fzfg": true,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPKK 161930Z 00000KT 5000 MIFG BR NSC 04/03 Q1022",
-      "taf": "TAF EPKK 161730Z 1618/1718 VRB02KT CAVOK"
+      "metar": "METAR EPKK 170030Z 06002KT 0800 R25/1300U FZFG NSC M01/M01 Q1021",
+      "taf": ""
     },
     {
       "icao": "EPKT",
@@ -371,48 +371,48 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPKT 161930Z 25006KT 8000 NSC 02/01 Q1022",
-      "taf": "TAF EPKT 161730Z 1618/1718 23007KT 9999 FEW015"
+      "metar": "METAR EPKT 170030Z 22005KT 8000 SCT010 01/M00 Q1020",
+      "taf": "TAF EPKT 162330Z 1700/1724 23007KT CAVOK"
     },
     {
       "icao": "EPLB",
-      "alert": "OK",
-      "vis_m": 8000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR EPLB 161930Z 23009KT 8000 BKN005 OVC018 02/02 Q1022",
-      "taf": "TAF EPLB 161730Z 1618/1718 22008KT 8000 OVC006"
-    },
-    {
-      "icao": "EPMO",
-      "alert": "OK",
-      "vis_m": 9000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR EPMO 161930Z 22008KT 9000 BKN049 06/05 Q1019",
-      "taf": "TAF EPMO 161730Z 1618/1718 21008KT 6000 BKN035"
-    },
-    {
-      "icao": "EPPO",
       "alert": "OK",
       "vis_m": 9999,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPPO 161930Z 22008KT 9999 FEW025 BKN048 06/05 Q1019",
-      "taf": "TAF EPPO 161730Z 1618/1718 23006KT 9999 SCT025"
+      "metar": "METAR EPLB 170030Z 23009KT 9999 BKN011 OVC025 02/01 Q1021",
+      "taf": "TAF EPLB 162330Z 1700/1724 23008KT 9999 BKN006"
+    },
+    {
+      "icao": "EPMO",
+      "alert": "OK",
+      "vis_m": 7000,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR EPMO 170030Z 20005KT 170V230 7000 BKN044 05/04 Q1019",
+      "taf": "TAF EPMO 161730Z 1618/1718 21008KT 6000 BKN035"
+    },
+    {
+      "icao": "EPPO",
+      "alert": "OK",
+      "vis_m": 4500,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR EPPO 170030Z 21006KT 4500 BR NSC 03/02 Q1018",
+      "taf": ""
     },
     {
       "icao": "EPRA",
       "alert": "OK",
-      "vis_m": 2000,
+      "vis_m": 5000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPRA 161930Z 19006KT 2000 BR OVC003 05/05 Q1021",
-      "taf": ""
+      "metar": "METAR EPRA 170030Z 20004KT 5000 BR OVC004 04/03 Q1020",
+      "taf": "TAF EPRA 162330Z 1700/1709 22008KT 6000 OVC006"
     },
     {
       "icao": "EPRZ",
@@ -421,8 +421,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPRZ 161930Z 20012KT 9999 FEW050CB 02/M00 Q1023",
-      "taf": "TAF EPRZ 161730Z 1618/1718 21010KT 9999 BKN040"
+      "metar": "METAR EPRZ 170030Z 21010KT CAVOK 01/M00 Q1022",
+      "taf": ""
     },
     {
       "icao": "EPSC",
@@ -431,48 +431,48 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPSC 161930Z 20007KT 170V240 CAVOK 09/06 Q1016",
+      "metar": "METAR EPSC 170030Z 16006KT CAVOK 06/05 Q1014",
       "taf": "TAF EPSC 161730Z 1618/1718 20008KT CAVOK"
     },
     {
       "icao": "EPSY",
       "alert": "OK",
-      "vis_m": 4000,
+      "vis_m": 3500,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPSY 161930Z 23004KT 200V270 4000 -DZ BR OVC002 05/04 Q1018",
-      "taf": "TAF EPSY 161730Z 1618/1703 21006KT 7000 BKN005"
+      "metar": "METAR EPSY 170030Z 21005KT 3500 BR OVC001 05/04 Q1017",
+      "taf": "TAF EPSY 162330Z 1700/1709 23006KT 5000 BR OVC005"
     },
     {
       "icao": "EPWA",
       "alert": "OK",
-      "vis_m": 7000,
+      "vis_m": 6000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPWA 161930Z VRB02KT 7000 MIFG SCT045 05/04 Q1020 TEMPO 2000 BR BKN005",
-      "taf": "TAF EPWA 161730Z 1618/1718 22006KT 9000 BKN030"
+      "metar": "METAR EPWA 170030Z 20004KT 170V230 6000 FEW006 BKN046 04/03 Q1019 TEMPO 3000 BR",
+      "taf": "TAF EPWA 162330Z 1700/1724 22006KT 4500 BR BKN010"
     },
     {
       "icao": "EPWR",
       "alert": "OK",
-      "vis_m": 8000,
+      "vis_m": 200,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EPWR 161930Z 18002KT 8000 MIFG NSC 03/02 Q1021",
-      "taf": "TAF EPWR 161730Z 1618/1718 20003KT CAVOK"
+      "metar": "METAR EPWR 170030Z 12005KT 0200 R29/0600N FG NSC 00/M00 Q1019",
+      "taf": "TAF EPWR 162330Z 1700/1724 13005KT 1500 BR NSC"
     },
     {
       "icao": "ESGG",
       "alert": "OK",
-      "vis_m": 2600,
+      "vis_m": 2400,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ESGG 161920Z 21019KT 2600 -RA VV003 07/07 Q1004",
-      "taf": "TAF ESGG 161730Z 1618/1718 21016KT 0200 FG VV002"
+      "metar": "METAR ESGG 170050Z 22016KT 2400 -RA VV003 06/06 Q1003",
+      "taf": "TAF ESGG 162330Z 1700/1724 21020KT 5000 -RA OVC003"
     },
     {
       "icao": "ESKN",
@@ -481,58 +481,58 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ESKN 161920Z 24006KT 9999 BKN017 06/06 Q1004",
-      "taf": "TAF ESKN 161730Z 1618/1718 25009KT 9999 BKN020"
+      "metar": "METAR ESKN 170050Z 21012KT 190V250 9999 SCT017 BKN026 08/08 Q1001",
+      "taf": "TAF ESKN 162330Z 1700/1724 20009KT 9999 BKN020"
     },
     {
       "icao": "ESMS",
-      "alert": "OK",
-      "vis_m": 7000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR ESMS 161920Z 21010KT 7000 BKN007 07/06 Q1011",
-      "taf": "TAF ESMS 161727Z 1618/1718 22013KT 4000 BR BKN005"
-    },
-    {
-      "icao": "ESSA",
       "alert": "OK",
       "vis_m": 9999,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR ESSA 161920Z 25008KT 9999 OVC006 04/03 Q1002 NOSIG",
-      "taf": "TAF ESSA 161730Z 1618/1718 26008KT 9999 OVC006"
+      "metar": "METAR ESMS 170050Z 21014KT CAVOK 07/05 Q1009",
+      "taf": "TAF ESMS 162327Z 1700/1724 21012KT 8000 FEW006 BKN030"
+    },
+    {
+      "icao": "ESSA",
+      "alert": "OK",
+      "vis_m": 500,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR ESSA 170050Z 14004KT 0500 VV004 03/03 Q1000 TEMPO 4000 RADZ BKN006",
+      "taf": "TAF ESSA 162330Z 1700/1724 18006KT 9999 MIFG OVC006"
     },
     {
       "icao": "EYKA",
       "alert": "OK",
-      "vis_m": 2900,
+      "vis_m": 1600,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EYKA 161920Z 22005KT 2900 BR OVC002 03/03 Q1015",
-      "taf": "TAF EYKA 161706Z 1618/1718 20008KT 1500 BR OVC002"
+      "metar": "METAR EYKA 170050Z AUTO 23006KT 1600 OVC002/// 03/03 Q1014",
+      "taf": "TAF EYKA 162313Z 1700/1724 21010KT 3000 BR OVC002"
     },
     {
       "icao": "EYPA",
       "alert": "OK",
-      "vis_m": 7000,
+      "vis_m": 9000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EYPA 161920Z 25006KT 210V350 7000 OVC003 07/07 Q1012",
-      "taf": "TAF EYPA 161714Z 1618/1718 26010KT 5000 BR OVC002"
+      "metar": "METAR EYPA 170050Z 23007KT 180V280 9000 OVC007 07/07 Q1012",
+      "taf": "TAF EYPA 162312Z 1700/1724 24010KT 5000 BR OVC005"
     },
     {
       "icao": "EYVI",
       "alert": "OK",
-      "vis_m": 2900,
+      "vis_m": 1200,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR EYVI 161920Z 19008KT 2900 -DZ BR OVC002 01/01 Q1015 NOSIG",
-      "taf": "TAF EYVI 161706Z 1618/1718 20010KT 1500 BR OVC002"
+      "metar": "METAR EYVI 170050Z 21009KT 1200 R01/P1800D -DZ BR OVC002 02/02 Q1015 NOSIG",
+      "taf": "TAF EYVI 162313Z 1700/1724 21010KT 1500 BR OVC002"
     },
     {
       "icao": "GCFV",
@@ -541,8 +541,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR GCFV 161930Z 32003KT 260V010 CAVOK 20/11 Q1027",
-      "taf": "TAF GCFV 161400Z 1615/1715 05005KT CAVOK TX23/1616Z TN15/1706Z"
+      "metar": "METAR GCFV 170030Z AUTO 33005KT CAVOK 16/00 Q1027",
+      "taf": "TAF GCFV 162000Z 1621/1721 33007KT CAVOK TX22/1713Z TN15/1706Z"
     },
     {
       "icao": "GCLP",
@@ -551,8 +551,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR GCLP 161930Z 36008KT 320V020 CAVOK 20/13 Q1027 NOSIG",
-      "taf": "TAF GCLP 161400Z 1615/1715 05007KT CAVOK TX23/1616Z TN18/1707Z"
+      "metar": "METAR GCLP 170030Z 36012KT CAVOK 19/07 Q1027 NOSIG",
+      "taf": "TAF GCLP 162000Z 1621/1721 35010KT CAVOK TX22/1714Z TN18/1707Z"
     },
     {
       "icao": "GCTS",
@@ -561,8 +561,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR GCTS 161930Z 07009KT CAVOK 21/16 Q1027 NOSIG",
-      "taf": "TAF GCTS 161400Z 1615/1715 11010KT CAVOK TX24/1616Z TN17/1705Z"
+      "metar": "METAR GCTS 170030Z 03007KT CAVOK 19/12 Q1028 NOSIG",
+      "taf": "TAF GCTS 162000Z 1621/1721 01005KT CAVOK TX23/1714Z TN17/1705Z"
     },
     {
       "icao": "GMAD",
@@ -571,8 +571,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR GMAD 161930Z 20010KT CAVOK 16/10 Q1026 NOSIG",
-      "taf": "TAF GMAD 161100Z 1612/1718 26008KT 8000 NSC"
+      "metar": "METAR GMAD 170030Z 04004KT CAVOK 11/10 Q1026 NOSIG",
+      "taf": "TAF GMAD 162300Z 1700/1806 18007KT CAVOK"
     },
     {
       "icao": "GMMN",
@@ -581,8 +581,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR GMMN 161930Z 24004KT CAVOK 14/07 Q1026 NOSIG",
-      "taf": "TAF GMMN 161700Z 1618/1724 30010KT CAVOK"
+      "metar": "METAR GMMN 170030Z 21006KT CAVOK 13/08 Q1025 NOSIG",
+      "taf": "TAF GMMN 162300Z 1700/1806 20008KT CAVOK"
     },
     {
       "icao": "GMMX",
@@ -591,8 +591,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR GMMX 161930Z 27005KT CAVOK 16/03 Q1027 NOSIG",
-      "taf": "TAF GMMX 161700Z 1618/1718 22005KT CAVOK"
+      "metar": "METAR GMMX 170030Z VRB01KT CAVOK 11/03 Q1027 NOSIG",
+      "taf": "TAF GMMX 162300Z 1700/1806 22006KT CAVOK"
     },
     {
       "icao": "HEGN",
@@ -601,8 +601,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR HEGN 161900Z 30010KT 9999 SCT020 BKN025 16/07 Q1017 NOSIG",
-      "taf": "TAF HEGN 161700Z 1618/1724 31014KT 9999 SCT025"
+      "metar": "METAR HEGN 170000Z 30010KT CAVOK 13/06 Q1017 NOSIG",
+      "taf": "TAF HEGN 162300Z 1700/1806 28008G20KT CAVOK"
     },
     {
       "icao": "HEMA",
@@ -611,8 +611,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR HEMA 161900Z 33005KT CAVOK 17/02 Q1017 NOSIG",
-      "taf": "TAF HEMA 161700Z 1618/1724 31016KT 9999 SCT025"
+      "metar": "METAR HEMA 170000Z 28007KT CAVOK 14/03 Q1016 NOSIG",
+      "taf": "TAF HEMA 162300Z 1700/1806 29008G20KT CAVOK"
     },
     {
       "icao": "HESH",
@@ -621,8 +621,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR HESH 161900Z 33004KT CAVOK 18/05 Q1016 NOSIG",
-      "taf": "TAF HESH 161700Z 1618/1724 35010KT 9999 SCT020"
+      "metar": "METAR HESH 170000Z 29005KT CAVOK 16/04 Q1016 NOSIG",
+      "taf": "TAF HESH 162300Z 1700/1806 30012KT CAVOK"
     },
     {
       "icao": "HESX",
@@ -631,8 +631,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR HESX 161900Z 03004KT CAVOK 12/05 Q1018 NOSIG",
-      "taf": "TAF HESX 161700Z 1618/1724 30008KT 9999 BKN030"
+      "metar": "METAR HESX 170000Z 27004KT CAVOK 10/06 Q1019 NOSIG",
+      "taf": "TAF HESX 162300Z 1700/1806 30008KT 9999 FEW025 SCT070"
     },
     {
       "icao": "LATI",
@@ -641,8 +641,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LATI 161920Z VRB03KT CAVOK 03/M03 Q1030 NOSIG",
-      "taf": "TAF LATI 161700Z 1618/1718 VRB04KT CAVOK TX17/1712Z TNM04/1705Z"
+      "metar": "METAR LATI 170050Z 16003KT CAVOK M00/M04 Q1029 NOSIG",
+      "taf": "TAF LATI 162300Z 1700/1724 VRB05KT CAVOK TX17/1712Z TNM04/1705Z"
     },
     {
       "icao": "LBPD",
@@ -651,18 +651,18 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LBPD 161930Z AUTO 32003KT 9999 SCT220/// 02/M03 Q1029 NOSIG",
-      "taf": "TAF LBPD 161700Z 1618/1718 VRB04KT 9999 SCT080"
+      "metar": "METAR LBPD 170030Z AUTO VRB02KT 9999 SCT150/// M01/M02 Q1028",
+      "taf": "TAF LBPD 162300Z 1700/1724 VRB04KT 8000 SCT080"
     },
     {
       "icao": "LBSF",
       "alert": "OK",
-      "vis_m": 2500,
-      "fzfg": false,
+      "vis_m": 2800,
+      "fzfg": true,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LBSF 161930Z AUTO 14003KT 2500 BR NCD M05/M06 Q1030 TEMPO 1500 BR",
-      "taf": "TAF LBSF 161700Z 1618/1718 VRB03KT 4000 BR SCT015"
+      "metar": "METAR LBSF 170030Z AUTO VRB02KT 2800 0650E R27/0700D BR SCT002/// M07/M08 Q1028 TEMPO 0600 FZFG BKN002",
+      "taf": "TAF LBSF 162300Z 1700/1724 VRB03KT 2000 BR BKN010"
     },
     {
       "icao": "LBWN",
@@ -671,8 +671,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LBWN 161930Z AUTO 00000KT 9999 NCD 01/M01 Q1029 NOSIG",
-      "taf": "TAF LBWN 161700Z 1618/1718 VRB04KT 9999 BKN033"
+      "metar": "METAR LBWN 170030Z AUTO 36003KT 9999 NCD M01/M01 Q1027 NOSIG",
+      "taf": "TAF LBWN 162300Z 1700/1724 VRB03KT 9999 BKN025"
     },
     {
       "icao": "LCLK",
@@ -681,8 +681,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LCLK 161930Z 34009KT 9999 FEW030 BKN060 13/08 Q1016 NOSIG",
-      "taf": "TAF LCLK 161730Z 1618/1718 35014KT 9999 FEW020 SCT045"
+      "metar": "METAR LCLK 170030Z 33010KT 9999 FEW030 BKN070 12/06 Q1016 NOSIG",
+      "taf": "TAF LCLK 162330Z 1700/1800 35009KT 9999 FEW030"
     },
     {
       "icao": "LCPH",
@@ -691,8 +691,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LCPH 161930Z AUTO 01003KT 310V080 9999 BKN080 12/06 Q1017 NOSIG",
-      "taf": "TAF LCPH 161730Z 1618/1718 02009KT 9999 FEW020 SCT045"
+      "metar": "METAR LCPH 170030Z AUTO 02006KT 9999 NCD 10/05 Q1016 NOSIG",
+      "taf": "TAF LCPH 162330Z 1700/1800 02009KT 9999 FEW030"
     },
     {
       "icao": "LEAL",
@@ -701,8 +701,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEAL 161930Z 29002KT CAVOK 09/07 Q1025 NOSIG",
-      "taf": "TAF LEAL 161700Z 1618/1718 VRB04KT 9999 SCT015 TX20/1712Z TN09/1706Z"
+      "metar": "METAR LEAL 170030Z 28003KT 230V290 CAVOK 06/05 Q1022 NOSIG",
+      "taf": "TAF LEAL 162300Z 1700/1724 VRB04KT 9999 FEW015 TX20/1712Z TN09/1706Z"
     },
     {
       "icao": "LEBB",
@@ -711,8 +711,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEBB 161930Z 16009KT 110V230 CAVOK 15/06 Q1020 NOSIG",
-      "taf": "TAF LEBB 161700Z 1618/1718 15009KT 9999 SCT020 TX14/1714Z TN09/1706Z"
+      "metar": "METAR LEBB 170030Z AUTO 05004KT 9999 BKN040 OVC046 14/07 Q1019",
+      "taf": "TAF LEBB 162300Z 1700/1724 15009KT 9999 FEW020 SCT040 TX15/1700Z TN10/1706Z"
     },
     {
       "icao": "LEBL",
@@ -721,48 +721,48 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEBL 161930Z 32004KT 290V350 8000 FEW018 11/10 Q1025 NOSIG",
-      "taf": "TAF LEBL 161700Z 1618/1718 34008KT 9999 SCT025 TX15/1713Z TN09/1707Z"
+      "metar": "METAR LEBL 170030Z 33006KT 8000 SCT020 BKN025 10/09 Q1022 NOSIG",
+      "taf": "TAF LEBL 162300Z 1700/1724 33008KT 9999 SCT020 TX15/1713Z TN09/1707Z"
     },
     {
       "icao": "LECH",
       "alert": "OK",
-      "vis_m": 9000,
+      "vis_m": 1600,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LECH 161930Z AUTO 00000KT 9000 NCD 06/06 Q1024",
-      "taf": "TAF LECH 161700Z 1618/1718 VRB04KT 9999 FEW010 TX14/1713Z TN03/1706Z"
+      "metar": "METAR LECH 170030Z AUTO VRB02KT 1600 BR BKN007 04/04 Q1021",
+      "taf": ""
     },
     {
       "icao": "LEMD",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 1900,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEMD 161930Z 13002KT 9999 SCT038 OVC047 09/04 Q1023 NOSIG",
-      "taf": "TAF LEMD 161700Z 1618/1724 VRB04KT 9999 SCT030 TX12/1715Z TN04/1706Z"
+      "metar": "METAR LEMD 170030Z VRB01KT 1900 RA BKN020 BKN030 OVC050 07/06 Q1019 NOSIG",
+      "taf": "TAF LEMD 162300Z 1700/1806 VRB03KT 9999 SCT030 TX12/1715Z TN04/1706Z"
     },
     {
       "icao": "LEMG",
-      "alert": "OK",
-      "vis_m": 9999,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LEMG 161930Z 28002KT CAVOK 11/10 Q1025 NOSIG",
-      "taf": "TAF LEMG 161700Z 1618/1718 14010KT CAVOK TX19/1714Z TN06/1706Z"
-    },
-    {
-      "icao": "LEVC",
       "alert": "OK",
       "vis_m": 8000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEVC 161930Z 30005KT 8000 NSC 08/07 Q1024 NOSIG",
-      "taf": "TAF LEVC 161700Z 1618/1718 VRB04KT 9999 FEW050 TX17/1712Z TN05/1706Z"
+      "metar": "METAR LEMG 170030Z 00000KT 8000 -RA BKN020 OVC085 11/10 Q1022 NOSIG",
+      "taf": "TAF LEMG 162300Z 1700/1724 VRB03KT 9999 BKN025 TX19/1714Z TN09/1706Z"
+    },
+    {
+      "icao": "LEVC",
+      "alert": "OK",
+      "vis_m": 9999,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LEVC 170030Z 28002KT CAVOK 05/04 Q1021 NOSIG",
+      "taf": "TAF LEVC 162300Z 1700/1724 VRB04KT 9999 FEW040 TX17/1712Z TN05/1706Z"
     },
     {
       "icao": "LEXJ",
@@ -771,28 +771,28 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEXJ 161930Z 23007KT 180V270 CAVOK 15/06 Q1018",
-      "taf": "TAF LEXJ 161400Z 1615/1715 20009KT 9999 SCT040 TX16/1615Z TN10/1706Z"
+      "metar": "METAR LEXJ 170030Z AUTO 21004KT 9999 -RA BKN011 BKN017 OVC024 12/11 Q1019",
+      "taf": ""
     },
     {
       "icao": "LEZG",
       "alert": "OK",
-      "vis_m": 500,
+      "vis_m": 400,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEZG 161930Z 14007KT 100V200 0500 R30R/1200D R12R/0750D R30L/0900U R12L/1200D FG VV002 04/03 Q1025 NOSIG",
+      "metar": "METAR LEZG 170030Z 11002KT 0400 R30R/1000N R12R/1000U R30L/0900N R12L/1000N FG VV002 04/04 Q1021 NOSIG",
       "taf": ""
     },
     {
       "icao": "LEZL",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 1900,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LEZL 161930Z 27004KT 230V340 9999 DZ FEW023 13/10 Q1024 NOSIG",
-      "taf": "TAF LEZL 161400Z 1615/1715 20005KT CAVOK TX17/1615Z TN08/1707Z"
+      "metar": "METAR LEZL 170030Z AUTO 01009KT 1900 +RA SCT003 BKN009 11/11 Q1020",
+      "taf": "TAF LEZL 162000Z 1621/1721 23005KT CAVOK TX14/1715Z TN08/1707Z"
     },
     {
       "icao": "LFBD",
@@ -801,8 +801,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFBD 161930Z AUTO 17008KT CAVOK 10/06 Q1019 NOSIG",
-      "taf": "TAF LFBD 161700Z 1618/1724 14010KT CAVOK TX12/1713Z TN07/1704Z"
+      "metar": "METAR LFBD 170030Z AUTO 16005KT CAVOK 09/07 Q1018 TEMPO 4000 -RA",
+      "taf": "TAF LFBD 162300Z 1700/1806 20007KT 9999 BKN025 TX12/1713Z TN07/1704Z"
     },
     {
       "icao": "LFLL",
@@ -811,8 +811,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFLL 161930Z 17017KT 140V200 CAVOK 12/07 Q1022 TEMPO 18020G35KT",
-      "taf": "TAF LFLL 161700Z 1618/1724 18012G25KT CAVOK"
+      "metar": "METAR LFLL 170030Z 18012KT CAVOK 12/05 Q1021 TEMPO 19020G35KT",
+      "taf": "TAF LFLL 162300Z 1700/1806 18015G25KT CAVOK"
     },
     {
       "icao": "LFLS",
@@ -821,7 +821,7 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFLS 161930Z AUTO 26011KT CAVOK 09/06 Q1023",
+      "metar": "METAR LFLS 170030Z AUTO 23012KT 220V280 CAVOK 11/03 Q1021",
       "taf": "TAF LFLS 161400Z 1615/1715 24010KT CAVOK"
     },
     {
@@ -831,8 +831,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFMN 161930Z 33008KT 9999 FEW033 BKN260 11/07 Q1028 NOSIG",
-      "taf": "TAF LFMN 161400Z 1615/1721 20007KT CAVOK"
+      "metar": "METAR LFMN 170030Z 33010KT CAVOK 09/05 Q1026 NOSIG",
+      "taf": "TAF LFMN 162000Z 1621/1803 33010KT CAVOK"
     },
     {
       "icao": "LFOB",
@@ -841,8 +841,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFOB 161930Z AUTO 18011KT CAVOK 07/06 Q1015",
-      "taf": ""
+      "metar": "METAR LFOB 170030Z AUTO 16005KT 9999 RA FEW023/// SCT029/// BKN047/// ///TCU 09/07 Q1012",
+      "taf": "TAF LFOB 162300Z 1700/1724 19010KT 9999 OVC015"
     },
     {
       "icao": "LFPO",
@@ -851,8 +851,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFPO 161930Z 17006KT 140V200 CAVOK 06/05 Q1016 NOSIG",
-      "taf": "TAF LFPO 161700Z 1618/1724 18004KT CAVOK"
+      "metar": "METAR LFPO 170030Z 19007KT 9999 -RA NSC 08/06 Q1014 NOSIG",
+      "taf": "TAF LFPO 162300Z 1700/1806 20010KT CAVOK"
     },
     {
       "icao": "LFSB",
@@ -861,8 +861,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LFSB 161930Z AUTO 18005KT 7000 NSC 04/03 Q1021",
-      "taf": "TAF LFSB 161700Z 1618/1718 16005KT CAVOK"
+      "metar": "METAR LFSB 170030Z AUTO 16004KT 7000 NSC 01/00 Q1021",
+      "taf": "TAF LFSB 162316Z 1700/1724 16005KT 8000 NSC"
     },
     {
       "icao": "LGAV",
@@ -871,8 +871,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LGAV 161920Z 01010KT 9999 FEW025 08/M01 Q1030 NOSIG",
-      "taf": "TAF LGAV 161700Z 1618/1718 02012KT 9999 FEW025"
+      "metar": "METAR LGAV 170050Z 25005KT 220V310 9999 FEW025 04/M02 Q1029 NOSIG",
+      "taf": "TAF LGAV 162300Z 1700/1724 02012KT 9999 FEW025"
     },
     {
       "icao": "LGTS",
@@ -881,27 +881,27 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LGTS 161920Z VRB03KT CAVOK 01/M02 Q1031 NOSIG",
-      "taf": "TAF LGTS 161700Z 1618/1718 VRB03KT 9999 FEW025"
+      "metar": "METAR LGTS 170050Z VRB03KT CAVOK M00/M03 Q1029 NOSIG",
+      "taf": "TAF LGTS 162300Z 1700/1724 VRB03KT 9999 FEW025"
     },
     {
       "icao": "LHBP",
       "alert": "OK",
-      "vis_m": 1400,
+      "vis_m": 1700,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LHBP 161930Z 10005KT 1400 R13R/P2000N R13L/1700D BR OVC002 03/03 Q1027 BECMG 0700 FG OVC001",
-      "taf": "TAF LHBP 161715Z 1618/1718 08006KT 3000 BR OVC004"
+      "metar": "METAR LHBP 170030Z 03004KT 360V060 1700 BR OVC001 02/01 Q1026 NOSIG",
+      "taf": "TAF LHBP 162315Z 1700/1724 08006KT 3000 BR OVC005"
     },
     {
       "icao": "LHDC",
       "alert": "OK",
-      "vis_m": 2200,
+      "vis_m": 4700,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LHDC 161915Z AUTO 06004KT 2200 -RA BR SCT001 01/00 Q1029",
+      "metar": "METAR LHDC 170015Z AUTO 05002KT 4700 BR NSC 00/M00 Q1027",
       "taf": ""
     },
     {
@@ -911,48 +911,48 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIBD 161920Z 20004KT CAVOK 06/05 Q1029",
-      "taf": "TAF LIBD 161700Z 1618/1718 19005KT 9000 NSC"
+      "metar": "METAR LIBD 170050Z 20005KT CAVOK 06/04 Q1028",
+      "taf": "TAF LIBD 162300Z 1700/1724 21005KT CAVOK"
     },
     {
       "icao": "LIBG",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 6000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIBG 161920Z AUTO 10004KT 9999 FEW028/// BKN240/// 04/04 Q1030",
+      "metar": "METAR LIBG 170050Z AUTO 08002KT 6000 SCT230/// 02/02 Q1028",
       "taf": "TAF LIBG 161700Z 1618/1718 VRB05KT 8000 NSC"
     },
     {
       "icao": "LIBP",
       "alert": "OK",
-      "vis_m": 100,
+      "vis_m": 7000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIBP 161920Z AUTO 25004KT 0100 R22/0500N -RA FG VV002 07/07 Q1030",
-      "taf": "TAF LIBP 161700Z 1618/1718 VRB05KT 2000 BR BKN006"
+      "metar": "METAR LIBP 170050Z AUTO 24004KT 7000 OVC016/// 05/05 Q1028",
+      "taf": "TAF LIBP 162300Z 1700/1724 22005KT 2000 BR BKN006"
     },
     {
       "icao": "LIBR",
+      "alert": "OK",
+      "vis_m": 7000,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LIBR 170050Z 23004KT 7000 NSC 06/06 Q1028",
+      "taf": "TAF LIBR 162300Z 1700/1724 22006KT CAVOK"
+    },
+    {
+      "icao": "LICA",
       "alert": "OK",
       "vis_m": 9999,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIBR 161920Z 23005KT CAVOK 08/06 Q1030",
-      "taf": "TAF LIBR 161700Z 1618/1718 22006KT 8000 NSC"
-    },
-    {
-      "icao": "LICA",
-      "alert": "OK",
-      "vis_m": 5000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LICA 161920Z AUTO 08006KT 5000 BR NCD 04/03 Q1031",
-      "taf": "TAF LICA 161700Z 1618/1718 VRB05KT CAVOK"
+      "metar": "METAR LICA 170050Z AUTO 08006KT 9999 NCD 03/03 Q1030",
+      "taf": "TAF LICA 162300Z 1700/1724 VRB05KT CAVOK"
     },
     {
       "icao": "LICC",
@@ -961,8 +961,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LICC 161920Z 20004KT CAVOK 10/07 Q1031",
-      "taf": "TAF LICC 161700Z 1618/1718 27005KT CAVOK"
+      "metar": "METAR LICC 170050Z 24008KT CAVOK 07/05 Q1029",
+      "taf": "TAF LICC 162300Z 1700/1724 27005KT CAVOK"
     },
     {
       "icao": "LICJ",
@@ -971,38 +971,38 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LICJ 161920Z 17005KT CAVOK 12/09 Q1030",
-      "taf": "TAF LICJ 161700Z 1618/1718 16005KT 9999 FEW030"
+      "metar": "METAR LICJ 170050Z 18006KT CAVOK 13/07 Q1029",
+      "taf": "TAF LICJ 162300Z 1700/1724 16005KT 9999 FEW030"
     },
     {
       "icao": "LIMC",
       "alert": "OK",
-      "vis_m": 9000,
+      "vis_m": 3000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIMC 161920Z 35002KT 9000 BKN040 07/03 Q1028 NOSIG",
-      "taf": "TAF LIMC 161700Z 1618/1724 VRB04KT 6000 BKN030"
+      "metar": "METAR LIMC 170050Z VRB02KT 3000 -DZ BR BKN015 06/05 Q1027 NOSIG",
+      "taf": "TAF LIMC 162300Z 1700/1806 VRB04KT 6000 BKN030"
     },
     {
       "icao": "LIME",
       "alert": "OK",
-      "vis_m": 4000,
+      "vis_m": 2500,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIME 161920Z 06002KT 4000 BR SCT035 BKN055 06/04 Q1028 NOSIG",
-      "taf": "TAF LIME 161700Z 1618/1718 VRB04KT 7000 SCT030"
+      "metar": "METAR LIME 170050Z 13002KT 2500 -DZRA BR BKN025 06/05 Q1027 NOSIG",
+      "taf": "TAF LIME 162300Z 1700/1724 VRB04KT 5000 BR BKN030"
     },
     {
       "icao": "LIMF",
       "alert": "OK",
-      "vis_m": 4000,
+      "vis_m": 7000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIMF 161920Z VRB01KT 4000 BR SCT030 05/02 Q1028",
-      "taf": "TAF LIMF 161700Z 1618/1718 VRB04KT 5000 BR SCT030"
+      "metar": "METAR LIMF 170050Z VRB01KT 7000 BKN020 05/02 Q1027",
+      "taf": "TAF LIMF 162300Z 1700/1724 VRB04KT 5000 BR BKN030"
     },
     {
       "icao": "LIMJ",
@@ -1011,78 +1011,78 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIMJ 161920Z 15009KT 9999 FEW020 SCT033 15/11 Q1028",
-      "taf": "TAF LIMJ 161700Z 1618/1718 17015KT 9999 SCT010 BKN030"
+      "metar": "METAR LIMJ 170050Z 15010KT 9999 SCT020 15/11 Q1026",
+      "taf": "TAF LIMJ 162300Z 1700/1724 15015KT 9999 SCT010 BKN030"
     },
     {
       "icao": "LIPE",
       "alert": "OK",
-      "vis_m": 5000,
+      "vis_m": 3000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIPE 161920Z 16001KT 5000 BR FEW050 03/02 Q1029",
-      "taf": "TAF LIPE 161700Z 1618/1718 VRB04KT 6000 FEW040"
+      "metar": "METAR LIPE 170050Z 26002KT 3000 BR NSC 02/01 Q1027",
+      "taf": "TAF LIPE 162300Z 1700/1724 VRB04KT 3000 BR FEW040"
     },
     {
       "icao": "LIPH",
       "alert": "OK",
+      "vis_m": 2600,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LIPH 170050Z AUTO VRB01KT 2600 BR OVC024/// 06/05 Q1027",
+      "taf": "TAF LIPH 162300Z 1700/1724 VRB04KT 6000 BKN040"
+    },
+    {
+      "icao": "LIPQ",
+      "alert": "OK",
+      "vis_m": 1900,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LIPQ 170050Z AUTO 36003KT 1900 DZRA BR OVC013/// 06/06 Q1027",
+      "taf": "TAF LIPQ 162300Z 1700/1724 VRB04KT 6000 SCT025"
+    },
+    {
+      "icao": "LIPR",
+      "alert": "OK",
+      "vis_m": 9999,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LIPR 170050Z AUTO 23003KT 9999 NCD 03/02 Q1027",
+      "taf": "TAF LIPR 162300Z 1700/1724 VRB05KT 4000 BR NSC"
+    },
+    {
+      "icao": "LIPX",
+      "alert": "OK",
       "vis_m": 6000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIPH 161920Z VRB01KT 6000 SCT040 04/03 Q1029",
-      "taf": "TAF LIPH 161700Z 1618/1718 VRB04KT 6000 SCT040"
+      "metar": "METAR LIPX 170050Z AUTO VRB01KT 6000 FEW023/// BKN045/// 06/04 Q1027",
+      "taf": "TAF LIPX 162300Z 1700/1724 VRB04KT 4000 BR BKN030"
     },
     {
-      "icao": "LIPQ",
+      "icao": "LIPY",
+      "alert": "OK",
+      "vis_m": 4000,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LIPY 170050Z AUTO 20003KT 170V230 4000 R22/0550N BR VV002 05/03 Q1028",
+      "taf": "TAF LIPY 162300Z 1700/1724 VRB05KT 2000 BR SCT015"
+    },
+    {
+      "icao": "LIPZ",
       "alert": "OK",
       "vis_m": 5000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIPQ 161920Z AUTO VRB01KT 5000 BR FEW024/// BKN039/// 06/05 Q1029",
-      "taf": "TAF LIPQ 161700Z 1618/1718 VRB04KT 7000 BKN025"
-    },
-    {
-      "icao": "LIPR",
-      "alert": "OK",
-      "vis_m": 6000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LIPR 161920Z 24002KT 6000 NSC 03/02 Q1029",
-      "taf": "TAF LIPR 161700Z 1618/1718 VRB05KT 4000 BR NSC"
-    },
-    {
-      "icao": "LIPX",
-      "alert": "OK",
-      "vis_m": 7000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LIPX 161920Z 11003KT 7000 BKN040 06/04 Q1029",
-      "taf": "TAF LIPX 161700Z 1618/1718 VRB04KT 4000 BR SCT030"
-    },
-    {
-      "icao": "LIPY",
-      "alert": "OK",
-      "vis_m": 3200,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LIPY 161920Z AUTO 20003KT 3200 BR NCD 06/04 Q1029",
-      "taf": "TAF LIPY 161700Z 1618/1718 VRB05KT 6000 SCT015"
-    },
-    {
-      "icao": "LIPZ",
-      "alert": "OK",
-      "vis_m": 6000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LIPZ 161920Z 36003KT 320V060 6000 SCT035 06/04 Q1029 NOSIG",
-      "taf": "TAF LIPZ 161700Z 1618/1724 VRB05KT 6000 SCT040"
+      "metar": "METAR LIPZ 170050Z 01002KT 5000 BR BKN035 06/04 Q1028 NOSIG",
+      "taf": "TAF LIPZ 162300Z 1700/1806 VRB05KT 6000 BKN040"
     },
     {
       "icao": "LIRF",
@@ -1091,8 +1091,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIRF 161920Z AUTO 08003KT 9999 OVC032/// 09/08 Q1030",
-      "taf": "TAF LIRF 161700Z 1618/1724 08006KT 9999 BKN030"
+      "metar": "METAR LIRF 170050Z 09004KT 9999 SCT030 08/07 Q1028 NOSIG",
+      "taf": "TAF LIRF 162300Z 1700/1806 10006KT 9999 BKN025"
     },
     {
       "icao": "LIRN",
@@ -1101,8 +1101,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIRN 161920Z AUTO VRB02KT 9999 NCD 09/05 Q1030",
-      "taf": "TAF LIRN 161700Z 1618/1718 VRB05KT 9999 FEW030"
+      "metar": "METAR LIRN 170050Z 35002KT CAVOK 06/04 Q1029 NOSIG",
+      "taf": "TAF LIRN 162300Z 1700/1724 VRB05KT 9999 FEW030"
     },
     {
       "icao": "LIRP",
@@ -1111,17 +1111,17 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIRP 161915Z 12005KT 9999 FEW040 SCT050 08/06 Q1029 NOSIG",
-      "taf": "TAF LIRP 161700Z 1618/1718 11005KT 9999 FEW020 SCT050 BKN070"
+      "metar": "METAR LIRP 170015Z 13005KT 9999 OVC035 09/07 Q1028 NOSIG",
+      "taf": "TAF LIRP 162300Z 1700/1724 15004KT 9999 FEW020 SCT030 BKN060"
     },
     {
       "icao": "LIRZ",
       "alert": "OK",
-      "vis_m": 4200,
+      "vis_m": 5000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LIRZ 161920Z AUTO 12001KT 4200 BR BKN030/// 04/04 Q1030",
+      "metar": "METAR LIRZ 170050Z AUTO VRB01KT 5000 BR BKN035/// 05/05 Q1029",
       "taf": "TAF LIRZ 161700Z 1618/1718 VRB05KT 6000 BKN030"
     },
     {
@@ -1131,8 +1131,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LJLJ 161930Z VRB02KT CAVOK M01/M02 Q1026 NOSIG",
-      "taf": "TAF LJLJ 161700Z 1618/1718 VRB02KT CAVOK"
+      "metar": "METAR LJLJ 170030Z 30003KT 260V340 9999 FEW025 BKN036 M01/M01 Q1025 NOSIG",
+      "taf": "TAF LJLJ 162300Z 1700/1800 30005KT 9999 SCT020"
     },
     {
       "icao": "LKMT",
@@ -1141,48 +1141,48 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LKMT 161930Z 23013KT 9000 NSC 03/01 Q1023 NOSIG",
-      "taf": "TAF LKMT 161700Z 1618/1718 23011KT CAVOK"
+      "metar": "METAR LKMT 170030Z 23013KT 9000 SCT018 03/02 Q1021 NOSIG",
+      "taf": "TAF LKMT 162300Z 1700/1724 23013KT CAVOK"
     },
     {
       "icao": "LKPR",
-      "alert": "OK",
-      "vis_m": 9999,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LKPR 161930Z 15004KT 9999 FEW011 04/02 Q1021 NOSIG",
-      "taf": "TAF LKPR 161700Z 1618/1724 22008KT 9999 OVC015"
-    },
-    {
-      "icao": "LLBG",
       "alert": "OK",
       "vis_m": 5000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LLBG 161920Z 16004KT 5000 TSRA FEW025CB BKN040 12/10 Q1017 NOSIG",
-      "taf": "TAF LLBG 161703Z 1618/1718 16008KT 9999 SCT045 TX16/1711Z TN11/1704Z"
+      "metar": "METAR LKPR 170030Z 15006KT 5000 BR FEW002 BKN006 03/02 Q1019 TEMPO 2000 BR BKN003",
+      "taf": "TAF LKPR 162300Z 1700/1806 16004KT 5000 BR BKN008"
     },
     {
-      "icao": "LMML",
+      "icao": "LLBG",
       "alert": "OK",
       "vis_m": 9999,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LMML 161915Z 00000KT CAVOK 10/08 Q1031",
+      "metar": "METAR LLBG 170050Z 16007KT 9999 FEW035TCU FEW043 12/10 Q1016 RERA TEMPO 7000 RA RMK BKN063",
+      "taf": "TAF LLBG 162303Z 1700/1724 16007KT 9999 SCT035 BKN045 TX16/1712Z TN11/1704Z"
+    },
+    {
+      "icao": "LMML",
+      "alert": "OK",
+      "vis_m": null,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "",
       "taf": "TAF LMML 161700Z 1618/1718 07006KT 9999 FEW020"
     },
     {
       "icao": "LOWW",
       "alert": "OK",
-      "vis_m": 450,
+      "vis_m": 400,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LOWW 161920Z 16004KT 0450 R16/0450N R29/0500N FG FEW000 BKN001 03/03 Q1025 NOSIG",
-      "taf": "TAF LOWW 161715Z 1618/1724 13007KT 2500 BR BKN002 TX02/1722Z TN00/1701Z"
+      "metar": "METAR LOWW 170050Z 13006KT 0400 R16/0450N R29/0450N FG FEW000 BKN001 02/02 Q1022 TEMPO 0600 FG",
+      "taf": "TAF LOWW 162315Z 1700/1806 13007KT 1200 BCFG OVC002 TX02/1803Z TN00/1707Z"
     },
     {
       "icao": "LPFR",
@@ -1191,28 +1191,28 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LPFR 161930Z 19013KT 9999 -RA SCT014 BKN035 17/14 Q1022",
-      "taf": "TAF LPFR 161430Z 1618/1718 20010KT 9999 SCT020"
+      "metar": "METAR LPFR 170030Z 29010KT 9999 FEW020 13/12 Q1021",
+      "taf": "TAF LPFR 162300Z 1700/1724 30010KT 9999 SCT020"
     },
     {
       "icao": "LPMA",
-      "alert": "OK",
-      "vis_m": 8000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LPMA 161930Z 35008KT 280V040 8000 -RA BKN013 17/15 Q1029",
-      "taf": "TAF LPMA 161430Z 1618/1718 36012KT 9999 SCT015"
-    },
-    {
-      "icao": "LPPR",
       "alert": "OK",
       "vis_m": 9999,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LPPR 161930Z VRB01KT 9999 FEW037 11/10 Q1021",
-      "taf": "TAF LPPR 161700Z 1618/1718 VRB02KT 9999 FEW015 BKN030"
+      "metar": "METAR LPMA 170030Z 35015KT 9999 SCT015 17/09 Q1029",
+      "taf": "TAF LPMA 162300Z 1700/1724 36015KT 9999 SCT015"
+    },
+    {
+      "icao": "LPPR",
+      "alert": "OK",
+      "vis_m": 2000,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LPPR 170030Z VRB02KT 2000 0600E BR BCFG SCT002 FEW022TCU BKN030 08/08 Q1021",
+      "taf": "TAF LPPR 162300Z 1700/1724 VRB02KT 5000 BR SCT004"
     },
     {
       "icao": "LPPS",
@@ -1221,8 +1221,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LPPS 161930Z 35016KT 9999 BKN014 18/13 Q1029",
-      "taf": "TAF LPPS 161700Z 1618/1724 36012KT 9999 SCT015"
+      "metar": "METAR LPPS 170030Z 34009KT 9999 FEW015 17/09 Q1030",
+      "taf": "TAF LPPS 162300Z 1700/1806 36012KT 9999 SCT015"
     },
     {
       "icao": "LPPT",
@@ -1231,78 +1231,78 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LPPT 161930Z 31005KT 280V340 9999 FEW010 SCT030 13/13 Q1022 NOSIG",
-      "taf": "TAF LPPT 161700Z 1618/1724 33010KT 9999 SCT020"
+      "metar": "METAR LPPT 170030Z 27003KT 9999 FEW020 10/09 Q1021 NOSIG",
+      "taf": "TAF LPPT 162300Z 1700/1806 VRB02KT 9999 SCT020"
     },
     {
       "icao": "LQBK",
       "alert": "OK",
-      "vis_m": 9000,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LQBK 161930Z VRB01KT 9000 NSC 01/00 Q1026 NOSIG",
+      "metar": "",
       "taf": "TAF LQBK 161700Z 1618/1718 VRB02KT CAVOK TX10/1713Z TN00/1706Z"
     },
     {
       "icao": "LQSA",
       "alert": "OK",
-      "vis_m": 500,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LQSA 161930Z 19003KT 0500 R11/0600N FG VV003 01/01 Q1028 NOSIG",
+      "metar": "",
       "taf": "TAF LQSA 161700Z 1618/1718 VRB02KT 3000 BR OVC003 TX06/1712Z TNM01/1706Z"
     },
     {
       "icao": "LQTZ",
       "alert": "OK",
-      "vis_m": 9000,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LQTZ 161930Z VRB01KT 9000 NSC 01/01 Q1026",
+      "metar": "",
       "taf": "TAF LQTZ 161700Z 1618/1718 VRB02KT CAVOK TX12/1713Z TNM02/1706Z"
     },
     {
       "icao": "LRBC",
       "alert": "OK",
-      "vis_m": 7000,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LRBC 161930Z 15002KT 7000 NSC 00/M01 Q1026",
-      "taf": "TAF LRBC 161700Z 1618/1703 VRB04KT 9999 OVC030"
-    },
-    {
-      "icao": "LRBS",
-      "alert": "OK",
-      "vis_m": 4500,
-      "fzfg": false,
-      "metar_trigger": false,
-      "taf_trigger": false,
-      "metar": "METAR LRBS 161930Z 27004KT 4500 BR NSC 01/00 Q1029 NOSIG",
-      "taf": "TAF LRBS 161700Z 1618/1718 24008KT 5000 BR NSC"
-    },
-    {
-      "icao": "LRBV",
-      "alert": "OK",
       "vis_m": 9999,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRBV 161930Z VRB02KT 9999 BKN023 M01/M02 Q1029",
-      "taf": "TAF LRBV 161700Z 1618/1703 VRB04KT 9999 SCT015 OVC020"
+      "metar": "METAR LRBC 170030Z 20005KT CAVOK 00/M02 Q1025",
+      "taf": "TAF LRBC 162300Z 1700/1709 16008KT 3000 BR SCT055"
     },
     {
-      "icao": "LRCL",
+      "icao": "LRBS",
+      "alert": "OK",
+      "vis_m": 6000,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LRBS 170030Z 25003KT 6000 NSC 01/M00 Q1027 NOSIG",
+      "taf": "TAF LRBS 162300Z 1700/1724 VRB04KT 5000 BR NSC"
+    },
+    {
+      "icao": "LRBV",
       "alert": "OK",
       "vis_m": 5000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRCL 161930Z 05004KT 020V080 5000 BR FEW004 BKN029 OVC033 M01/M01 Q1029",
-      "taf": "TAF LRCL 161700Z 1618/1703 VRB04KT 5000 BR BKN010"
+      "metar": "METAR LRBV 170030Z AUTO 10003KT 5000 BR OVC180/// M02/M02 Q1027",
+      "taf": "TAF LRBV 162000Z 1621/1706 VRB04KT 9999 BKN025"
+    },
+    {
+      "icao": "LRCL",
+      "alert": "OK",
+      "vis_m": 6000,
+      "fzfg": false,
+      "metar_trigger": false,
+      "taf_trigger": false,
+      "metar": "METAR LRCL 170030Z 08005KT 050V110 6000 SCT032 BKN036 OVC041 M01/M02 Q1027",
+      "taf": "TAF LRCL 162300Z 1700/1709 VRB04KT 5000 BR BKN010"
     },
     {
       "icao": "LRCV",
@@ -1311,28 +1311,28 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRCV 161930Z 29002KT CAVOK M00/M00 Q1028",
-      "taf": "TAF LRCV 161700Z 1618/1703 VRB04KT 5000 BR NSC"
+      "metar": "METAR LRCV 170030Z 00000KT CAVOK M01/M01 Q1027",
+      "taf": "TAF LRCV 162300Z 1700/1709 VRB04KT CAVOK"
     },
     {
       "icao": "LRIA",
       "alert": "OK",
-      "vis_m": 300,
+      "vis_m": 150,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRIA 161930Z 28001KT 0300 R14/0900D -DZ FG BKN002 OVC009 03/03 Q1027",
-      "taf": "TAF LRIA 161700Z 1618/1703 VRB04KT 0350 -DZ FG BKN005 OVC010"
+      "metar": "METAR LRIA 170030Z 10004KT 0150 R14/0500N FG VV001 01/01 Q1025",
+      "taf": "TAF LRIA 162300Z 1700/1709 12006KT 0150 FG OVC002"
     },
     {
       "icao": "LROP",
       "alert": "OK",
-      "vis_m": 5000,
+      "vis_m": 6000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LROP 161930Z 25004KT 5000 BR NSC 01/01 Q1028 NOSIG",
-      "taf": "TAF LROP 161700Z 1618/1718 24008KT 5000 BR NSC"
+      "metar": "METAR LROP 170030Z 22006KT 6000 NSC 00/00 Q1027 NOSIG",
+      "taf": "TAF LROP 162300Z 1700/1724 VRB04KT 5000 BR NSC"
     },
     {
       "icao": "LRSB",
@@ -1341,17 +1341,17 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRSB 161930Z 14003KT 9999 FEW063 M00/M02 Q1029",
-      "taf": "TAF LRSB 161700Z 1618/1718 VRB04KT 9999 BKN060"
+      "metar": "METAR LRSB 170030Z 12003KT 100V170 CAVOK M00/M02 Q1026",
+      "taf": "TAF LRSB 162300Z 1700/1724 VRB04KT CAVOK"
     },
     {
       "icao": "LRSM",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 8000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRSM 161930Z AUTO 11004KT 9999 FEW021/// OVC027/// 01/M00 Q1029",
+      "metar": "METAR LRSM 170030Z AUTO 09004KT 8000 FEW049/// 01/M00 Q1027",
       "taf": "TAF LRSM 161400Z 1615/1624 VRB04KT 5000 -DZ BR BKN010 OVC020"
     },
     {
@@ -1361,8 +1361,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRSV 161930Z VRB03KT 9999 SCT031 04/01 Q1024",
-      "taf": "TAF LRSV 161700Z 1618/1703 VRB04KT 9999 OVC020"
+      "metar": "METAR LRSV 170030Z 19005KT 9999 -RA NSC 02/00 Q1023",
+      "taf": "TAF LRSV 162300Z 1700/1709 20006KT CAVOK"
     },
     {
       "icao": "LRTM",
@@ -1371,8 +1371,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRTM 161930Z 06004KT 6000 SCT024 BKN030 M00/M01 Q1030",
-      "taf": "TAF LRTM 161700Z 1618/1703 VRB04KT 5000 BR SCT015 OVC020"
+      "metar": "METAR LRTM 170030Z 08002KT 6000 FEW016 SCT030 M00/M01 Q1028",
+      "taf": "TAF LRTM 162300Z 1700/1709 VRB04KT 5000 BR BKN010"
     },
     {
       "icao": "LRTR",
@@ -1381,8 +1381,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LRTR 161930Z 10007KT CAVOK 01/01 Q1028",
-      "taf": "TAF LRTR 161700Z 1618/1718 11006KT 9999 BKN035"
+      "metar": "METAR LRTR 170030Z 09008KT CAVOK 00/M00 Q1026",
+      "taf": "TAF LRTR 162300Z 1700/1724 11008KT CAVOK"
     },
     {
       "icao": "LTAC",
@@ -1391,8 +1391,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LTAC 161920Z 02003KT 350V050 9999 SCT040 M04/M08 Q1025 NOSIG RMK RWY21C 04003KT 020V080 RWY03L 03002KT RWY21R 05001KT RWY03R 00000KT RWY21L 36004KT",
-      "taf": "TAF LTAC 161640Z 1618/1718 VRB02KT 9999 SCT040"
+      "metar": "METAR LTAC 170050Z 03004KT 9999 FEW040 M08/M10 Q1025 NOSIG RMK RWY21C 08004KT RWY03L 03005KT RWY21R 06004KT RWY03R 00000KT RWY21L 03006KT",
+      "taf": "TAF LTAC 162240Z 1700/1724 VRB02KT 9999 SCT040"
     },
     {
       "icao": "LTFM",
@@ -1401,98 +1401,98 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LTFM 161920Z 19002KT CAVOK 01/M02 Q1030 NOSIG RMK RWY17L 24004KT 140V280 RWY34L 22003KT RWY16R 00000KT RWY36 21003KT RWY18 20004KT",
-      "taf": "TAF LTFM 161640Z 1618/1724 20007KT CAVOK"
+      "metar": "METAR LTFM 170050Z 20007KT CAVOK M01/M02 Q1029 NOSIG RMK RWY17L 20005KT 160V230 RWY34L 21003KT 160V230 RWY16R 22005KT RWY36 19004KT RWY18 20009KT",
+      "taf": "TAF LTFM 162240Z 1700/1806 20007KT CAVOK"
     },
     {
       "icao": "LUKK",
       "alert": "OK",
-      "vis_m": 1300,
+      "vis_m": 500,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LUKK 161930Z 22002KT 1300 0800SW R08/0900N DZ PRFG OVC002 01/01 Q1026 TEMPO 0600 DZ FG VV002",
+      "metar": "METAR LUKK 170030Z 20002KT 0500 0450SW R08/0500N FG VV002 01/01 Q1026 TEMPO 0350 DZ FG VV002",
       "taf": ""
     },
     {
       "icao": "LWOH",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LWOH 161920Z 34004KT CAVOK M03/M05 Q1030",
-      "taf": "TAF LWOH 161740Z 1618/1718 34008KT CAVOK"
+      "metar": "",
+      "taf": "TAF LWOH 162030Z 1621/1721 34008KT CAVOK"
     },
     {
       "icao": "LWSK",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LWSK 161920Z VRB01KT CAVOK M02/M05 Q1031 NOSIG",
-      "taf": "TAF LWSK 161740Z 1618/1718 VRB02KT CAVOK"
+      "metar": "",
+      "taf": "TAF LWSK 162030Z 1621/1721 VRB02KT CAVOK"
     },
     {
       "icao": "LYBE",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LYBE 161930Z 14006KT CAVOK 04/00 Q1027 NOSIG",
+      "metar": "",
       "taf": "TAF LYBE 161700Z 1618/1718 14005KT CAVOK TX11/1713Z TN00/1705Z"
     },
     {
       "icao": "LYNI",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LYNI 161930Z 13005KT CAVOK M00/M02 Q1030 NOSIG",
+      "metar": "",
       "taf": "TAF LYNI 161700Z 1618/1718 09004KT CAVOK TX08/1713Z TNM02/1705Z"
     },
     {
       "icao": "LYPG",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LYPG 161930Z 36004KT CAVOK 02/00 Q1030 NOSIG",
+      "metar": "",
       "taf": "TAF LYPG 161700Z 1618/1718 VRB02KT CAVOK TX12/1713Z TN00/1706Z"
     },
     {
       "icao": "LZIB",
       "alert": "OK",
-      "vis_m": 6000,
+      "vis_m": 500,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LZIB 161930Z 04007KT 6000 OVC004 04/03 Q1025 TEMPO OVC002",
+      "metar": "METAR LZIB 170030Z 04007KT 0500 R31/0750N R22/0800N FG VV002 02/02 Q1024 TEMPO OVC001",
       "taf": ""
     },
     {
       "icao": "LZKZ",
       "alert": "OK",
-      "vis_m": 800,
+      "vis_m": 300,
       "fzfg": true,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LZKZ 161930Z 18004KT 0800 R01/P2000N FZFG OVC002 M00/M00 Q1028 TEMPO 0500 FZDZ FZFG",
-      "taf": "TAF LZKZ 161715Z 1618/1718 20005KT 0500 -FZDZ FZFG OVC001"
+      "metar": "METAR LZKZ 170030Z 18004KT 0300 R01/0750N -FZDZ FZFG OVC002 M00/M00 Q1026 NOSIG",
+      "taf": "TAF LZKZ 162315Z 1700/1800 20005KT 0300 -FZDZ FZFG OVC001"
     },
     {
       "icao": "LZTT",
       "alert": "OK",
-      "vis_m": 8000,
-      "fzfg": false,
+      "vis_m": 550,
+      "fzfg": true,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR LZTT 161930Z VRB02KT 8000 FEW003 M04/M04 Q1023",
-      "taf": "TAF LZTT 161715Z 1618/1718 VRB02KT 9999 FEW010"
+      "metar": "METAR LZTT 170030Z VRB02KT 0550 R27/1900D FZFG SCT001 M05/M06 Q1022",
+      "taf": "TAF LZTT 162315Z 1700/1800 VRB02KT 1100 BR BKN004"
     },
     {
       "icao": "OEJN",
@@ -1501,8 +1501,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR OEJN 161900Z 33008KT 9999 FEW040 SCT100 24/17 Q1014 NOSIG",
-      "taf": "TAF OEJN 161700Z 1618/1724 36008KT 9999 SCT040"
+      "metar": "METAR OEJN 170000Z 36009KT 9999 SCT040 23/16 Q1013 NOSIG",
+      "taf": "TAF OEJN 162300Z 1700/1806 VRB03KT 9999 SCT040"
     },
     {
       "icao": "OEMA",
@@ -1511,28 +1511,28 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR OEMA 161900Z 21010KT 9999 FEW035 20/08 Q1016 NOSIG",
-      "taf": "TAF OEMA 161700Z 1618/1724 28006KT 9999 SCT045"
+      "metar": "METAR OEMA 170000Z 29008KT 9999 SCT040 18/08 Q1016 NOSIG",
+      "taf": "TAF OEMA 162300Z 1700/1806 22008KT 9999 SCT040"
     },
     {
       "icao": "OJAI",
       "alert": "OK",
-      "vis_m": 5000,
+      "vis_m": 4000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR OJAI 161900Z 25005KT 5000 HZ NSC 08/06 Q1017 NOSIG",
-      "taf": "TAF OJAI 161700Z 1618/1724 25012KT 5000 HZ FEW025TCU SCT030"
+      "metar": "METAR OJAI 170000Z 26008KT 4000 BR SCT030 SCT080 08/06 Q1016 NOSIG",
+      "taf": "TAF OJAI 162300Z 1700/1806 25012KT 5000 HZ FEW025TCU SCT030"
     },
     {
       "icao": "OMAA",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 6000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR OMAA 161930Z 03004KT CAVOK 23/19 Q1015 NOSIG",
-      "taf": "TAF OMAA 161700Z 1618/1800 05005KT 8000 NSC"
+      "metar": "METAR OMAA 170030Z 10005KT 6000 NSC 20/18 Q1013 NOSIG",
+      "taf": "TAF OMAA 162300Z 1700/1806 11005KT 8000 NSC"
     },
     {
       "icao": "OMDB",
@@ -1541,48 +1541,48 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR OMDB 161930Z 09005KT 060V120 CAVOK 24/17 Q1015 NOSIG",
-      "taf": "TAF OMDB 161700Z 1618/1800 08005KT 8000 NSC"
+      "metar": "METAR OMDB 170030Z 09004KT 050V110 CAVOK 22/18 Q1014 NOSIG",
+      "taf": "TAF OMDB 162300Z 1700/1806 13005KT 8000 NSC"
     },
     {
       "icao": "UAAA",
       "alert": "OK",
-      "vis_m": 5000,
+      "vis_m": null,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR UAAA 161930Z 31002MPS 270V340 5000 BR OVC013 M15/M17 Q1036 NOSIG",
-      "taf": ""
+      "metar": "",
+      "taf": "TAF UAAA 162301Z 1700/1724 22003MPS 6000 SCT011 BKN030 TXM10/1708Z TNM17/1702Z"
     },
     {
       "icao": "UBBB",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 8000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR UBBB 161930Z 30010KT 9999 SCT008 OVC020 08/07 Q1018 NOSIG",
-      "taf": "TAF UBBB 161705Z 1618/1718 15008KT 8000 BKN010 OVC023 TX07/1710Z TN05/1703Z"
+      "metar": "METAR UBBB 170030Z 32012KT 8000 -RA BKN008 OVC022 07/06 Q1019 NOSIG",
+      "taf": "TAF UBBB 162306Z 1700/1724 32018G28KT 8000 BKN008 OVC023 TX07/1710Z TN05/1703Z"
     },
     {
       "icao": "UDSG",
       "alert": "OK",
-      "vis_m": 3800,
+      "vis_m": 3700,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR UDSG 161930Z 13001KT 3800 -SN BR OVC030 M06/M06 Q1018 NOSIG",
-      "taf": "TAF UDSG 161700Z 1618/1718 VRB06KT 2000 BR OVC020"
+      "metar": "METAR UDSG 170030Z 35011KT 3700 BR OVC030 M04/M06 Q1017 NOSIG",
+      "taf": "TAF UDSG 162300Z 1700/1724 VRB06KT 2000 BR OVC020"
     },
     {
       "icao": "UDYZ",
       "alert": "OK",
-      "vis_m": 9999,
+      "vis_m": 6000,
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR UDYZ 161930Z 29001KT 9999 BKN026 01/M02 Q1019 NOSIG",
-      "taf": "TAF UDYZ 161700Z 1618/1718 VRB04KT 6000 BKN020"
+      "metar": "METAR UDYZ 170030Z 26001KT 6000 BKN030 M00/M02 Q1017 NOSIG",
+      "taf": ""
     },
     {
       "icao": "UGKO",
@@ -1591,8 +1591,8 @@
       "fzfg": false,
       "metar_trigger": false,
       "taf_trigger": false,
-      "metar": "METAR UGKO 161930Z 25010KT 9999 SCT019 BKN024 04/03 Q1026 NOSIG",
-      "taf": "TAF UGKO 161700Z 1618/1718 25007KT 9999 SCT023 OVC040 TX07/1711Z TN02/1702Z"
+      "metar": "METAR UGKO 170030Z 23008KT 9999 FEW013 SCT024 BKN066 03/02 Q1027 NOSIG",
+      "taf": "TAF UGKO 162300Z 1700/1724 25007KT 9999 SCT023 OVC040 TX07/1711Z TN00/1724Z"
     }
   ]
 }
